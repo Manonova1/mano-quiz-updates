@@ -1,0 +1,10 @@
+{
+  "version": "1.5.3",
+  "message": "يتوفر الآن تحديث جديد للعبة MANO QUIZ!",
+  "changelog": [
+    "تحسين نظام التحديثات المباشرة.",
+    "تحسين تجربة تحميل التحديثات.",
+    "تحسينات عامة على الأداء والاستقرار."
+  ],
+  "apkUrl": "https://github.com/Manonova1/mano-quiz-updates/releases/download/V1.5.3/Mano.Quiz.apk"
+}
